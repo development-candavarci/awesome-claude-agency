@@ -23,6 +23,7 @@ Resources built and used inside a working agency (SEO, ads, content, design):
 
 - [forgehouse.ai](https://forgehouse.ai) - a curated catalog of proven Claude skills, agents and MCP connectors, shipped with on-page proof from real client work instead of untested prompts.
 - [SEO Starter, a free Claude skill](https://github.com/development-candavarci/seo-starter) - a free, foundational on-page SEO check you can drop into Claude today.
+- [NotFair](https://github.com/nowork-studio/NotFair) - open-source Claude Code skills and plugin support for SEO, GEO, Google Ads and Meta Ads workflows.
 
 ## What belongs here
 

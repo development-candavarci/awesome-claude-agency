@@ -23,6 +23,7 @@ Resources built and used inside a working agency (SEO, ads, content, design):
 
 - [forgehouse.ai](https://forgehouse.ai) - a curated catalog of proven Claude skills, agents and MCP connectors, shipped with on-page proof from real client work instead of untested prompts.
 - [SEO Starter, a free Claude skill](https://github.com/development-candavarci/seo-starter) - a free, foundational on-page SEO check you can drop into Claude today.
+- [Lead Scorer Outreach](https://github.com/nymphar-ai/lead-scorer-plugin) - Claude Code skills and a hosted OAuth MCP server for turning market and LinkedIn monitoring into reviewed content, qualified prospects and tracked sales opportunities.
 
 ## What belongs here
 

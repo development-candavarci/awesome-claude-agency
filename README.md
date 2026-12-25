@@ -23,6 +23,7 @@ Resources built and used inside a working agency (SEO, ads, content, design):
 
 - [forgehouse.ai](https://forgehouse.ai) - a curated catalog of proven Claude skills, agents and MCP connectors, shipped with on-page proof from real client work instead of untested prompts.
 - [SEO Starter, a free Claude skill](https://github.com/development-candavarci/seo-starter) - a free, foundational on-page SEO check you can drop into Claude today.
+- [TokPortal](https://developers.tokportal.com/mcp) - Schedule posts and track results on TikTok and Instagram accounts operated by human managers. In Claude, request a country-specific quote before planning a client campaign.
 
 ## What belongs here
 
